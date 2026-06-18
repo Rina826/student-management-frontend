@@ -1,0 +1,55 @@
+:root {
+  color-scheme: light;
+  --color-background: #eef3fb;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f7f9fd;
+  --color-border: #d7deea;
+  --color-border-strong: #b9c6db;
+  --color-heading: #10203a;
+  --color-text: #4a5a73;
+  --color-primary: #1d6ef2;
+  --color-primary-hover: #1558c0;
+  --color-danger: #d64545;
+  --shadow-soft: 0 18px 50px rgba(24, 39, 75, 0.12);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--color-text);
+  background: var(--color-background);
+  transition: color 0.25s, background-color 0.25s;
+  line-height: 1.6;
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    'Fira Sans',
+    'Droid Sans',
+    'Helvetica Neue',
+    sans-serif;
+  font-size: 15px;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
